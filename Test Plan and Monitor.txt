@@ -1,0 +1,64 @@
+1.Explain about Test Plan and Monitor Activities
+
+1.Test Plan: 
+
+Planning in Software Testing is the process of preparing a plan for testing a software application. It helps the testing team decide what to test, how to test, who will perform the testing, and when the testing should be completed. Proper planning helps deliver a quality product on time.
+
+Defining Objectives
+
+Defining objectives means setting the goals of testing. The main objective is to ensure that the software works correctly and meets the customer requirements. Clear objectives help the testing team understand what they need to achieve.
+
+Scope Definition
+
+Scope definition means deciding which features of the software will be tested and which features will not be tested. This helps the team focus only on the required areas and avoid unnecessary work.
+
+Strategy and Approach
+
+The testing strategy and approach explain how testing will be performed. It includes the types of testing, such as functional or performance testing, and the testing method, such as Agile or Waterfall. 
+
+Resource Allocation
+
+Resource allocation means assigning the people, tools, test environment, and other resources needed for testing. Having the right resources helps complete testing smoothly and on time.
+
+Schedule and Milestones
+
+A testing schedule is prepared to plan when each testing activity should start and finish.
+
+Risk Assessment and Mitigation
+
+Risk assessment means identifying problems that may affect testing, such as requirement changes or lack of resources.
+
+Entry and Exit Criteria
+
+Entry criteria are the conditions that must be met before testing starts, such as having approved requirements and a ready test environment. 
+
+Test Deliverables
+
+Test deliverables are the documents created during testing. 
+These include the test plan, test cases, defect reports, and test summary report.
+These documents help record the testing process and its results.
+
+2.Monitoring in Software Testing
+
+Progress Tracking
+
+Progress tracking means checking how much testing work has been completed. 
+The team compares the completed work with the planned schedule to make sure everything is on time.
+
+Metrics Collection
+
+Metrics collection means collecting information about testing, such as the number of test cases passed, failed, and the defects found. This information helps measure the testing progress.
+
+Status Reporting
+
+Status reporting means giving regular updates about the testing work. 
+The report tells what work is completed, what work is pending, and what problems were found.
+
+Performance Measurement
+
+Performance measurement checks how well the software works. 
+It measures the speed, response time, and overall performance of the application.
+
+Risk Monitoring
+
+Risk monitoring means checking for problems that may affect testing, such as delays, requirement changes, or lack of resources. The team takes action to reduce these risks.
